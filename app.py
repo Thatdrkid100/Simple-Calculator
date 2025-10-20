@@ -1,7 +1,7 @@
 def multiply(*numbers):
     total = 1
     for number in numbers:
-        total *= number
+        print(number)
     return total
 
 
